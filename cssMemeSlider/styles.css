@@ -1,0 +1,31 @@
+:root {
+  --primary: #ffffff;
+  --secondary: #25282a;
+  --radio: #71abfe;
+  --radio-active: #bcbdbe;
+
+  --font-family: Roboto, Geneva, Arial, Helvetica, sans-serif;
+  --font-regular: 400;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100%;
+  font-family: var(--font-family);
+  font-weight: var(--font-regular);
+  font-style: normal;
+  font-size: 1rem;
+  line-height: 148%;
+  color: var(--primary);
+  background-color: var(--secondary);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
