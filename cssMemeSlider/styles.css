@@ -101,15 +101,46 @@ h1 {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 1rem;
 }
 
 .slider__control {
-  width: 14px;
-  height: 14px;
+  padding: 0.5rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.slider__control .disk {
+  display: block;
+  width: 0.875rem;
+  height: 0.875rem;
   border-radius: 50%;
   background-color: var(--radio);
-  cursor: pointer;
+  border: 0.125rem solid var(--radio);
+}
+
+.slider__control:hover .disk {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.slider__control .disk:active {
+  background-color: var(--radio-active);
+}
+
+#control-0:checked ~ .slider__controls > .slider__control:first-of-type > .disk,
+#control-1:checked
+  ~ .slider__controls
+  > .slider__control:nth-of-type(2)
+  > .disk,
+#control-2:checked
+  ~ .slider__controls
+  > .slider__control:nth-of-type(3)
+  > .disk,
+#control-3:checked
+  ~ .slider__controls
+  > .slider__control:nth-of-type(4)
+  > .disk {
+  background-color: transparent;
 }
 
 .slider__captions {
