@@ -1,11 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Kablammo&display=swap");
+
 :root {
   --primary: #ffffff;
   --secondary: #25282a;
   --radio: #71abfe;
   --radio-active: #bcbdbe;
 
-  --font-family: Roboto, Geneva, Arial, Helvetica, sans-serif;
-  --font-regular: 400;
+  --h1-font-size: clamp(1.75rem, 1rem + 2.5vw, 3rem);
+  --base-font-size: clamp(1rem, 0.9rem + 0.3vw, 1.125rem);
+  --space-sm: clamp(0.5rem, 0.4rem + 0.5vw, 0.75rem);
+  --space-md: clamp(1rem, 0.8rem + 1vw, 1.5rem);
+  --space-lg: clamp(1.5rem, 1rem + 2vw, 3rem);
 }
 
 * {
@@ -16,11 +21,13 @@
 
 body {
   height: 100%;
-  font-family: var(--font-family);
-  font-weight: var(--font-regular);
+  font-family: "Kablammo", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
   font-style: normal;
-  font-size: 1rem;
-  line-height: 148%;
+  font-variation-settings: "MORF" 0;
+  font-size: var(--base-font-size);
+  line-height: 1.5;
   color: var(--primary);
   background-color: var(--secondary);
 }
@@ -28,4 +35,77 @@ body {
 img {
   max-width: 100%;
   height: auto;
+  display: block;
+}
+
+h1 {
+  font-size: var(--h1-font-size);
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: var(--space-md);
+}
+
+.slider__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.slider__input {
+  display: none;
+}
+
+.slider__images {
+  overflow-x: hidden;
+  border-radius: 1rem;
+}
+
+.slider__row {
+  display: flex;
+  transition: transform 300ms ease-out;
+}
+
+.slider__images .slider__image {
+  flex: 1 0 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+
+#control-1:checked ~ .slider__images > .slider__row {
+  transform: translateX(-100%);
+}
+
+#control-2:checked ~ .slider__images > .slider__row {
+  transform: translateX(-200%);
+}
+
+#control-3:checked ~ .slider__images > .slider__row {
+  transform: translateX(-300%);
+}
+
+.slider__controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.slider__controls .slider__control {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: var(--radio);
+  cursor: pointer;
+}
+
+.slider {
+  max-width: 900px;
 }
