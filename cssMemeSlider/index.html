@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="assets/favicon/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/favicon/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="assets/favicon/favicon-16x16.png"
+    />
+    <link rel="manifest" href="assets/favicon/site.webmanifest" />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <title>Meme slider</title>
+  </head>
+  <body>
+    <main class="main">
+      <section class="slider" id="slider">
+        <h1 class="slider__header kablammo-header">Meme slider</h1>
+        <div class="slider__container">
+          <input
+            class="slider__input"
+            type="radio"
+            name="controls"
+            id="control-0"
+            checked
+          />
+          <input
+            class="slider__input"
+            type="radio"
+            name="controls"
+            id="control-1"
+          />
+          <input
+            class="slider__input"
+            type="radio"
+            name="controls"
+            id="control-2"
+          />
+          <input
+            class="slider__input"
+            type="radio"
+            name="controls"
+            id="control-3"
+          />
+          <div class="slider__images">
+            <div class="slider__row">
+              <img
+                class="slider__image"
+                src="assets/images/linda.gif"
+                alt="meme: linda"
+              />
+              <img
+                class="slider__image"
+                src="assets/images/trashcan.gif"
+                alt="meme: trashcan"
+              />
+              <img
+                class="slider__image"
+                src="assets/images/deadline.gif"
+                alt="meme: deadline"
+              />
+              <img
+                class="slider__image"
+                src="assets/images/hackerman.gif"
+                alt="meme: hackerman"
+              />
+            </div>
+          </div>
+          <div class="slider__controls">
+            <label class="slider__control" for="control-0">
+              <span class="disk"></span>
+            </label>
+            <label class="slider__control" for="control-1">
+              <span class="disk"></span>
+            </label>
+            <label class="slider__control" for="control-2">
+              <span class="disk"></span>
+            </label>
+            <label class="slider__control" for="control-3">
+              <span class="disk"></span>
+            </label>
+          </div>
+          <div class="slider__captions">
+            <div class="slider__row">
+              <p class="slider__caption">Linda...</p>
+              <p class="slider__caption">Something went wrong</p>
+              <p class="slider__caption">Deadline</p>
+              <p class="slider__caption">And... hackerman</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
